@@ -32,7 +32,36 @@
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 60px);
+  /* 3 equal columns */
+  grid-template-rows: repeat(3, 60px);
+  /* 3 equal rows */
+  gap: 5px;
+  /* spacing between squares */
+  margin: 20px auto;
+  /* center the board */
+  width: max-content;
+}
+
+.square {
+  width: 60px;
+  height: 60px;
+  background: #fff;
+  border: 1px solid #999;
+  font-size: 2rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  /* vertical center */
+  justify-content: center;
+  /* horizontal center */
+  cursor: pointer;
 }
